@@ -1,0 +1,28 @@
+{
+  "$schema": "collr.ciads/1",
+  "kind": "triad",
+  "name": "community-poll",
+  "data": {
+    "triad": 1,
+    "backend": {
+      "template": "poll"
+    },
+    "frontend": {
+      "fields": [
+        "Yes",
+        "No"
+      ]
+    }
+  },
+  "instructions": {
+    "purpose": "Run a localhost poll app — python run.py",
+    "rules": [
+      "never bind beyond 127.0.0.1",
+      "stdlib only"
+    ],
+    "entryPoints": {
+      "looks": "option buttons + live bars",
+      "does": "GET/POST /api/poll"
+    }
+  }
+}
