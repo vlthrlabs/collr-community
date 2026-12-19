@@ -1,0 +1,17 @@
+{
+  "format": "collr.deck/1",
+  "slides": [
+    {
+      "id": "s1",
+      "kicker": "WELCOME",
+      "title": "Community starter deck",
+      "body": "Import this file in Studio (Import → .json renamed to .html? no — paste as a deck payload) or study its shape."
+    },
+    {
+      "id": "s2",
+      "kicker": "TIP 01",
+      "title": "Your first slide",
+      "body": "Slides carry kicker/title/body plus optional photo, chart, embed and lens layers."
+    }
+  ]
+}
